@@ -89,6 +89,16 @@ export const profile = {
   ],
   works: [
     {
+      title: 'IP危険度チェッカーAI',
+      summary:
+        'IPアドレスの危険度をAIが判定する Web ツール。不正行為の報告、公開ポート、Web 上の脅威情報を調べ、判定の根拠とあわせて表示する。',
+      stack: ['TypeScript', 'Cloudflare Workers'],
+      href: 'https://ip-checker-ai.lem0n.cc/',
+      link: 'Web サイトで見る',
+      linkLabel: 'IP危険度チェッカーAI の Web サイトを見る',
+      featured: true,
+    },
+    {
       title: 'Vencode',
       summary:
         '動画の解像度、FPS、コーデックを端末内で変換する Android アプリ。ハードウェアアクセラレーションを使い、動画を外部へ送らずに処理する。Google Play で公開中。',
